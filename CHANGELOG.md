@@ -9,7 +9,10 @@ registry, not merge dates on `main` - see [Releasing](./README.md#releasing).
 
 ## [Unreleased]
 
-Nothing yet.
+### Changed
+
+- Built and tested against Medusa 2.25.4 (was 2.23.0); the peer dependencies pin 2.25.4, so
+  install it alongside that Medusa version.
 
 ## [0.2.0] - 2026-11-22
 
