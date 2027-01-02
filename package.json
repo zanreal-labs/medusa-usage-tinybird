@@ -1,6 +1,6 @@
 {
   "name": "@zanreal/medusa-usage-tinybird",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Tinybird usage sink for @zanreal/medusa-usage: an append-only usage event log in a column store, deduplicated on read so a retry cannot double count.",
   "keywords": [
     "clickhouse",
@@ -68,7 +68,7 @@
   },
   "peerDependencies": {
     "@medusajs/framework": "2.25.9",
-    "@zanreal/medusa-usage": ">=0.2.0"
+    "@zanreal/medusa-usage": ">=0.3.0"
   },
   "engines": {
     "node": ">=22.22.0"
